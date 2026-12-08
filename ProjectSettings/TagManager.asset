@@ -1,0 +1,61 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags: []
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: background
+    uniqueID: 3468976383
+    locked: 0
+  - name: basket_bwd
+    uniqueID: 1958521605
+    locked: 0
+  - name: ball
+    uniqueID: 477338123
+    locked: 0
+  - name: basket_fwd
+    uniqueID: 1864203367
+    locked: 0
+  - name: slingShot
+    uniqueID: 3840613151
+    locked: 0
+  - name: dot
+    uniqueID: 1748499273
+    locked: 0
