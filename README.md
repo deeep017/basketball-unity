@@ -1,7 +1,3 @@
-
-
-https://github.com/user-attachments/assets/be6c4828-287a-4ac9-80bd-6d20972393a6
-
 # Basketball | Aim, arc, score
 
 A 2D basketball prototype built around aiming and launching a ball toward the hoop.
@@ -11,6 +7,10 @@ A 2D basketball prototype built around aiming and launching a ball toward the ho
 ![Gameplay preview](media/gameplay.png)
 
 ## Gameplay
+
+**Gameplay preview** (30-second excerpt; full recording linked below)
+
+https://github.com/user-attachments/assets/be6c4828-287a-4ac9-80bd-6d20972393a6
 
 - [Watch gameplay recording 1](media/gameplay-1.mp4)
 
